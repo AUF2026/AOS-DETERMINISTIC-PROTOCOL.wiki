@@ -5,7 +5,7 @@
 *   [**🔐 03. Notarizzazione SHA-512**](03.-Notarizzazione-SHA-512-e-Integrità)
 *   [**📁 04. Guida per Contractor**](04.-Guida-per-Contractor-e-Auditor)
 *   [**📖 05. Glossario AOS**](05.-Glossario-della-Realtà-AOS)
-*   [**🧬 06. Congruenza Universale**](06.-Congruenza-Universale-dei-Decimali-)
+*   [**🧬 06. Congruenza Universale**](06.-Congruenza-Universale-dei-Decimali-Profondi)
 *   [**🕸️ 07. Lattice Universale e PoD**](07.-Lattice-Universale-e-PoD)
 
 ---
