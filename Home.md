@@ -34,6 +34,10 @@ AOS non simula la realtà: la **rileva**. Attraverso un'architettura a 600 decim
 *   [**05. Glossario della Realtà AOS**](05.-Glossario-della-Realtà-AOS)  
     *Lessico tecnico e definizioni della Strategia Nobel 2026.*
 
+*   [**🧬 06. Congruenza Universale**](06.-Congruenza-Universale-dei-Decimali-Profondi)
+
+*   [**🕸️ 07. Lattice Universale e PoD**](07.-Lattice-Universale-e-PoD)
+
 ---
 **Author:** Alain Faure — *Singlepoint Mind*  
 **Status:** `MASTER_LOCKED`  
